@@ -1,7 +1,7 @@
 // Smoke tests. Tagged @smoke so the CD job can run them against the live site after a deploy.
 import { test, expect } from './fixtures.mjs';
 
-const PROJECTS = ['HeyTurbulence', 'Duely', 'Roamly', 'Tailor', 'Page Destroyer'];
+const PROJECTS = ['Airbourne', 'HeyTurbulence', 'Duely', 'Roamly', 'Tailor', 'Page Destroyer'];
 
 test.describe('smoke @smoke', () => {
   test('profile shows who I am, where I work and what I built', async ({ page }) => {
@@ -47,6 +47,14 @@ test.describe('smoke @smoke', () => {
     const card = page.locator('#work article', { hasText: 'HeyTurbulence' }).first();
     await expect(card.getByRole('link', { name: /Open HeyTurbulence/ })).toHaveAttribute('href', 'https://heyturbulence.com/');
     for (const old of ['/heyturbulence/', '/airmap/']) expect((await request.get(old)).status(), old).toBe(404);
+  });
+
+  test('Airbourne is featured first and links to airbourne.voylark.com', async ({ page }) => {
+    await page.goto('/');
+    const card = page.locator('#work article').first();
+    await expect(card.locator('h3')).toHaveText('Airbourne');
+    await expect(card.getByRole('link', { name: /Open Airbourne/ })).toHaveAttribute('href', 'https://airbourne.voylark.com/');
+    await expect(card.getByRole('img', { name: /Airbourne by Voylark/ })).toBeVisible();
   });
 
   test('hero terminal types its intro, then takes commands', async ({ page }) => {
