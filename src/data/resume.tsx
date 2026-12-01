@@ -211,7 +211,7 @@ export const PROJECTS: Project[] = [
     dates: "Coming early 2027",
     stat: { value: "5 alerts", label: "delay, gate, cancellation, diversion and baggage belt, as they change" },
     description:
-      "Voylark's India-first live flight tracker for iPhone and Android. Add a flight from a ticket PDF, a screenshot, a boarding pass or your calendar, get alerts the moment anything changes, and share it on WhatsApp with one link. In English, Hindi and Hinglish.",
+      "Voylark's live flight tracker for iPhone and Android. Add a flight from a ticket PDF, a screenshot, a boarding pass or your calendar, get alerts the moment anything changes, and share it on WhatsApp with one link.",
     steps: ["Import a ticket or boarding pass", "Alerts for gate, delay and cancellation", "Fog and check-in reminders", "Baggage belt the moment you land"],
     tech: ["SwiftUI", "Kotlin", "Jetpack Compose", "Supabase", "Postgres", "Deno", "FCM", "AeroDataBox"],
     image: "/assets/img/airbourne-800.webp",
