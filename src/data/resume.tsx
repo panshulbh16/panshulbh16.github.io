@@ -51,7 +51,7 @@ export const TERMINAL: [string, string, boolean?][] = [
   ["Building on", "Oracle Cloud since 2021"],
   ["After hours", "Next.js · Cloudflare Workers · Claude"],
   ["Shipped", "Duely · Roamly · Tailor · Page Destroyer"],
-  ["Building", "HeyTurbulence, a turbulence checker by Roamly"],
+  ["Building", "Airbourne by Voylark · HeyTurbulence by Roamly"],
   ["Location", "Bengaluru, India"],
   ["Status", "Shipping", true],
 ];
@@ -204,6 +204,19 @@ export type Project = {
 };
 
 export const PROJECTS: Project[] = [
+  {
+    title: "Airbourne",
+    href: "https://airbourne.voylark.com/",
+    category: "Travel · flights",
+    dates: "Coming early 2027",
+    stat: { value: "5 alerts", label: "delay, gate, cancellation, diversion and baggage belt, as they change" },
+    description:
+      "Voylark's India-first live flight tracker for iPhone and Android. Add a flight from a ticket PDF, a screenshot, a boarding pass or your calendar, get alerts the moment anything changes, and share it on WhatsApp with one link. In English, Hindi and Hinglish.",
+    steps: ["Import a ticket or boarding pass", "Alerts for gate, delay and cancellation", "Fog and check-in reminders", "Baggage belt the moment you land"],
+    tech: ["SwiftUI", "Kotlin", "Jetpack Compose", "Supabase", "Postgres", "Deno", "FCM", "AeroDataBox"],
+    image: "/assets/img/airbourne-800.webp",
+    imageAlt: "Airbourne by Voylark: a flight card with a gate-change alert beside a landed screen showing baggage belt 7",
+  },
   {
     title: "HeyTurbulence",
     href: "https://heyturbulence.com/",
