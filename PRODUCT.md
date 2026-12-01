@@ -31,7 +31,7 @@ Two tracks at once: enterprise Oracle Cloud work by day (SoftClouds, then Deloit
 
 - Work: Deloitte USI, Technology Consultant, Oracle CX practice, Aug 2025 – present; SoftClouds, Software Engineer, Oct 2021 – May 2025 (owner confirmed).
 - Education: MS Ramaiah University of Applied Sciences (degree and years unknown; do not invent).
-- Products, all live: Duely (heyduely.com, web + iOS + Android), Roamly (heyroamly.com), Tailor (Railway URL); plus Page Destroyer, a Chrome extension. In progress: HeyTurbulence (heyturbulence.com, a Roamly prototype) and Airbourne by Voylark (airbourne.voylark.com), an India-first flight tracker for iOS and Android, not in the stores yet (coming early 2027). Screenshots in `public/assets/img/`.
+- Products, all live: Duely (heyduely.com, web + iOS + Android), Roamly (heyroamly.com), Tailor (Railway URL). In progress: HeyTurbulence (heyturbulence.com, a Roamly prototype) and Airbourne by Voylark (airbourne.voylark.com), an India-first flight tracker for iOS and Android, not in the stores yet (coming early 2027). Screenshots in `public/assets/img/`.
 - No photo of the owner yet; no testimonials, client names, metrics or user counts. Never fabricate any of these.
 
 ## Product Principles
