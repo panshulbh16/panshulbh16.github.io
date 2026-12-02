@@ -50,7 +50,7 @@ export const TERMINAL: [string, string, boolean?][] = [
   ["Practice", "Oracle CX · Redwood · Sales & Service Cloud"],
   ["Building on", "Oracle Cloud since 2021"],
   ["After hours", "Next.js · Cloudflare Workers · Claude"],
-  ["Shipped", "Duely · Roamly · Tailor · Page Destroyer"],
+  ["Shipped", "Duely · Roamly · Tailor"],
   ["Building", "Airbourne by Voylark · HeyTurbulence by Roamly"],
   ["Location", "Bengaluru, India"],
   ["Status", "Shipping", true],
@@ -60,7 +60,7 @@ export const TERMINAL: [string, string, boolean?][] = [
 export const ABOUT = [
   "I'm a technology consultant in Deloitte's Oracle CX practice, where I design and build sales and service systems on Oracle Cloud Redwood for companies in the US and Canada.",
   "Before Deloitte I worked at SoftClouds, building Oracle Sales and Service Cloud implementations and custom Visual Builder extensions for global clients.",
-  "After hours I take my own ideas from first sketch to production: three web products and a Chrome extension, each designed, built, deployed and run by me.",
+  "After hours I take my own ideas from first sketch to production: three web products, each designed, built, deployed and run by me.",
 ];
 
 export type Link = { label: string; href: string };
@@ -269,20 +269,6 @@ export const PROJECTS: Project[] = [
     tech: ["Next.js", "Claude", "SQLite", "Razorpay"],
     image: "/assets/img/tailor-800.webp",
     imageAlt: "Tailor: résumé and job-description boxes beside a results panel",
-  },
-  {
-    title: "Page Destroyer",
-    href: "/page-destroyer/",
-    category: "Chrome extension",
-    dates: "Oct 2026",
-    stat: { value: "0", label: "bytes collected. Nothing leaves your browser" },
-    description:
-      "Stuck on a slow portal or a ticket that won't move? Click the icon and smash the page. Repair it with one key when you're done.",
-    steps: ["Hammer", "Gun", "Chainsaw", "Fire"],
-    tech: ["Chrome extension", "Canvas", "Web Audio"],
-    image: "/assets/img/page-destroyer-800.webp",
-    imageAlt: "A web page after a Page Destroyer session: glass cracks, a chainsaw cut, bullet holes and a scorch mark",
-    extension: true,
   },
 ];
 

@@ -1,7 +1,7 @@
 // Smoke tests. Tagged @smoke so the CD job can run them against the live site after a deploy.
 import { test, expect } from './fixtures.mjs';
 
-const PROJECTS = ['Airbourne', 'HeyTurbulence', 'Duely', 'Roamly', 'Tailor', 'Page Destroyer'];
+const PROJECTS = ['Airbourne', 'HeyTurbulence', 'Duely', 'Roamly', 'Tailor'];
 
 test.describe('smoke @smoke', () => {
   test('profile shows who I am, where I work and what I built', async ({ page }) => {
@@ -23,18 +23,9 @@ test.describe('smoke @smoke', () => {
     await expect(page.locator('#skills h3').first()).toHaveText('Oracle Cloud');
   });
 
-  test('Page Destroyer has a working install link, its own page and a privacy policy', async ({ page, request }) => {
+  test('Page Destroyer is absent from the portfolio and its standalone pages still load', async ({ page }) => {
     await page.goto('/');
-    const install = page.locator('[data-chrome-link]');
-    const href = await install.getAttribute('href');
-    expect(href === '/page-destroyer/page-destroyer.zip' || href.startsWith('https://chromewebstore.google.com/')).toBe(true);
-    if (!href.startsWith('https://')) expect((await request.get(href)).ok()).toBe(true);
-
-    await page.getByRole('button', { name: 'Smash this page' }).click();
-    await expect(page.locator('[data-page-destroyer]')).toHaveCount(1);
-    await page.keyboard.press('Escape');
-    await expect(page.locator('[data-page-destroyer]')).toHaveCount(0);
-
+    await expect(page.getByText('Page Destroyer', { exact: true })).toHaveCount(0);
     for (const path of ['/page-destroyer/', '/page-destroyer/privacy/']) {
       const res = await page.goto(path);
       expect(res.ok()).toBe(true);

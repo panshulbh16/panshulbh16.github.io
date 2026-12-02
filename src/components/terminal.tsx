@@ -1,6 +1,5 @@
 "use client";
 
-import { smashThisPage } from "@/components/smash-button";
 import { NAV, PROFILE, PROJECTS, TERMINAL } from "@/data/resume";
 import { useTheme } from "next-themes";
 import { useEffect, useRef, useState, useSyncExternalStore, type KeyboardEvent, type ReactNode } from "react";
@@ -17,7 +16,6 @@ const COMMANDS = [
   "projects",
   ...SECTIONS,
   ...PROJECTS.map((p) => slug(p.title)),
-  "smash",
   "email",
   "linkedin",
   "github",
@@ -180,7 +178,6 @@ export function Terminal({ finish }: { finish: boolean }) {
               [SECTIONS.join("  "), "jump to a section"],
               ["projects", "what I've shipped"],
               [PROJECTS.filter((p) => !p.extension).map((p) => slug(p.title)).join("  "), "open a product"],
-              ["smash", "smash this page (Page Destroyer)"],
               ["email", "copy my email address"],
               ["linkedin, github", "open my profiles"],
               ["theme", "switch light / dark"],
@@ -230,9 +227,6 @@ export function Terminal({ finish }: { finish: boolean }) {
         setTheme(want);
         return <Dim>Theme: {want}</Dim>;
       }
-      case "smash":
-        smashThisPage();
-        return <Dim>Smash away. Press Esc to put the page back.</Dim>;
       case "sudo":
         return `${PROFILE.handle} is not in the sudoers file. This incident will be reported.`;
       default:

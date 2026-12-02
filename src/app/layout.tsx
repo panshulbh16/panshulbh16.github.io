@@ -4,7 +4,6 @@ import { EDUCATION, PROFILE, PROJECTS, SKILL_GROUPS } from "@/data/resume";
 import type { Metadata, Viewport } from "next";
 import { GeistMono } from "geist/font/mono";
 import { GeistSans } from "geist/font/sans";
-import Script from "next/script";
 import "./globals.css";
 
 const title = `${PROFILE.name} · Technology consultant and product engineer`;
@@ -72,8 +71,6 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <SiteHeader />
           {children}
         </ThemeProvider>
-        {/* Page Destroyer's install link (shared with /page-destroyer/). */}
-        <Script src="/page-destroyer/store.js" type="module" strategy="lazyOnload" />
       </body>
     </html>
   );
