@@ -1,19 +1,21 @@
 // Smoke tests. Tagged @smoke so the CD job can run them against the live site after a deploy.
 import { test, expect } from './fixtures.mjs';
 
-const PROJECTS = ['Airbourne', 'HeyTurbulence', 'Duely', 'Roamly', 'Tailor'];
+const PROJECTS = ['Airbourne', 'HeyTurbulence', 'Voykoo', 'Tailor'];
 
 test.describe('smoke @smoke', () => {
   test('profile shows who I am, where I work and what I built', async ({ page }) => {
     await page.goto('/');
     await expect(page.locator('h1')).toHaveText('Panshul Bharadwaj');
-    for (const heading of ['Selected work', 'Experience', 'Skills and tools', 'Get in touch']) {
+    for (const heading of ['Projects', 'Experience', 'Skills and tools', 'Get in touch']) {
       await expect(page.getByRole('heading', { name: heading })).toBeVisible();
     }
     await expect(page.locator('#experience')).toContainText('Deloitte USI');
     await expect(page.locator('#experience')).toContainText('SoftClouds');
     await expect(page.locator('#skills')).toContainText('MS Ramaiah University of Applied Sciences');
     await expect(page.locator('#work h3')).toHaveText(PROJECTS);
+    await expect(page.getByRole('link', { name: 'Open Voykoo' })).toHaveAttribute('href', 'https://voykoo.com/');
+    await expect(page.locator('body')).not.toContainText(/Duely|HeyRoamly/i);
     await expect(page.locator('#contact')).toContainText('bharadwajpanshul@gmail.com');
 
     // Nothing on the page reads as job hunting: Deloitte colleagues can see it.

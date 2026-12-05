@@ -78,11 +78,9 @@ export function Hero() {
           </p>
           <p className="rise mt-6 max-w-2xl text-[17px] leading-[1.75] text-pretty sm:text-xl" style={delay(240)}>
             I build sales and service systems on <b className="font-medium text-ink">Oracle Cloud</b> at{" "}
-            <b className="font-medium text-ink">Deloitte</b>, and after hours I ship my own projects:{" "}
-            <b className="font-medium text-ink">Duely</b>, <b className="font-medium text-ink">Roamly</b> and{" "}
-            <b className="font-medium text-ink">Tailor</b>, all live,{" "}
-            <b className="font-medium text-ink">HeyTurbulence</b>, live as a prototype, and{" "}
-            <b className="font-medium text-ink">Airbourne</b>, a flight tracker coming to iOS and Android.
+            <b className="font-medium text-ink">Deloitte USI</b>. Outside work I build{" "}
+            <b className="font-medium text-ink">Voykoo</b>, an AI travel planner, and{" "}
+            <b className="font-medium text-ink">Airbourne</b>, a flight tracker for iPhone and Android.
           </p>
           <div className="rise mt-9 flex flex-wrap items-center justify-center gap-x-8 gap-y-4" style={delay(320)}>
             <a
@@ -90,7 +88,7 @@ export function Hero() {
               className="inline-flex items-center gap-2 rounded-full bg-accent px-7 py-3.5 text-[17px] font-medium text-on-accent transition-transform hover:scale-[1.03]"
             >
               <ArrowDown className="size-[18px]" aria-hidden />
-              See my work
+              See my projects
             </a>
             <a href="#contact" className="group inline-flex items-center gap-1 text-[17px] font-medium text-accent">
               Get in touch

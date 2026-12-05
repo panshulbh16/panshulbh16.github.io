@@ -191,8 +191,7 @@ function WorkCard({ p }: { p: Project }) {
 
 function Work() {
   return (
-    <Section id="work" title="Selected work">
-      <p className="reveal mt-4 max-w-2xl text-lg">Products I designed, built and run myself, end to end.</p>
+    <Section id="work" title="Projects">
       <div className="mt-14 space-y-6">
         {PROJECTS.map((p) => (
           <WorkCard key={p.title} p={p} />
@@ -351,7 +350,7 @@ function Contact() {
   return (
     <Section id="contact" title="Get in touch">
       <p className="reveal mt-6 max-w-2xl text-lg leading-relaxed">
-        Have a question about Airbourne, Roamly, HeyTurbulence, Duely, or Tailor? Email me or connect with me on LinkedIn.
+        For questions about my projects or my work with Oracle Cloud and applied AI, email me or connect on LinkedIn.
       </p>
       <a
         href={`mailto:${PROFILE.email}`}

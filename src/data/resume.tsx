@@ -33,7 +33,7 @@ export const PROFILE = {
   avatarUrl: "",
   role: "Technology Consultant & Product Engineer",
   description:
-    "Technology consultant at Deloitte, building on Oracle Cloud. Outside work I design, build and run my own software products.",
+    "I build Oracle Fusion Sales and Service applications at Deloitte USI. My independent projects include Voykoo, an AI travel planner, and Airbourne, a mobile flight tracker.",
   location: "Bengaluru, India",
   email: "bharadwajpanshul@gmail.com",
   github: "https://github.com/panshulbh16",
@@ -41,7 +41,7 @@ export const PROFILE = {
 };
 
 // Badge above the name. Deliberately not an availability signal.
-export const HERO_BADGE = { status: "4 products live", tags: "Oracle Cloud · Full-stack · AI" };
+export const HERO_BADGE = { status: "4 featured projects", tags: "Oracle Cloud · Full-stack · AI" };
 
 // Output of `describe engineer panshul` in the hero terminal. [key, value, accent?]
 export const TERMINAL: [string, string, boolean?][] = [
@@ -50,8 +50,8 @@ export const TERMINAL: [string, string, boolean?][] = [
   ["Practice", "Oracle CX · Redwood · Sales & Service Cloud"],
   ["Building on", "Oracle Cloud since 2021"],
   ["After hours", "Next.js · Cloudflare Workers · Claude"],
-  ["Shipped", "Duely · Roamly · Tailor"],
-  ["Building", "Airbourne by Voylark · HeyTurbulence by Roamly"],
+  ["Shipped", "Voykoo · Tailor"],
+  ["Building", "Airbourne by Voylark · HeyTurbulence"],
   ["Location", "Bengaluru, India"],
   ["Status", "Shipping", true],
 ];
@@ -60,7 +60,7 @@ export const TERMINAL: [string, string, boolean?][] = [
 export const ABOUT = [
   "I'm a technology consultant in Deloitte's Oracle CX practice, where I design and build sales and service systems on Oracle Cloud Redwood for companies in the US and Canada.",
   "Before Deloitte I worked at SoftClouds, building Oracle Sales and Service Cloud implementations and custom Visual Builder extensions for global clients.",
-  "After hours I take my own ideas from first sketch to production: three web products, each designed, built, deployed and run by me.",
+  "Outside work I build Voykoo, a travel planner that turns dates, interests and driving pace into a day-by-day itinerary. I'm also developing Airbourne, a mobile flight tracker.",
 ];
 
 export type Link = { label: string; href: string };
@@ -95,8 +95,8 @@ export const EXPERIENCE: Experience[] = [
             rest: " fitted to each client's sales and service processes.",
           },
           {
-            lead: "Turn business and compliance requirements into system designs",
-            rest: " that stay maintainable, working directly with client stakeholders.",
+            lead: "Built an internal sales copilot prototype",
+            rest: " using Oracle AI Agent Studio and retrieval-augmented generation to summarize opportunities and suggest follow-up actions.",
           },
         ],
       },
@@ -167,13 +167,15 @@ export const SKILL_GROUPS: SkillGroup[] = [
     skills: [
       { name: "Oracle Fusion Cloud", oracle: true },
       { name: "Sales & Service Cloud", oracle: true },
+      { name: "Oracle AI Agent Studio", oracle: true },
       { name: "Redwood", oracle: true },
       { name: "Visual Builder Studio (VBS)", oracle: true },
     ],
   },
+  { title: "Applied AI", icon: "layers", skills: [S.claude, { name: "Retrieval-augmented generation" }, { name: "Prompt engineering" }] },
   { title: "Languages", icon: "code", skills: [S.ts, S.js, S.py] },
   { title: "Frameworks", icon: "layers", skills: [S.react, S.next, S.rn, S.expo, S.node, S.hono, S.tw] },
-  { title: "Cloud & Data", icon: "cloud", skills: [S.cfw, S.d1, S.sqlite, S.pg, S.drizzle, S.claude] },
+  { title: "Cloud & Data", icon: "cloud", skills: [S.cfw, S.d1, S.sqlite, S.pg, S.drizzle] },
   { title: "Tools", icon: "wrench", skills: [S.git, S.gha, S.vitest, S.razorpay, S.resend] },
 ];
 
@@ -224,37 +226,24 @@ export const PROJECTS: Project[] = [
     dates: "Nov 2026 · live prototype",
     stat: { value: "16 days", label: "of turbulence forecast, flight by flight, before you fly" },
     description:
-      "Roamly's turbulence checker: see how bumpy any flight may be, up to 16 days ahead. Import your flights from Google Calendar, see every route on a globe, and turn a trip into a share card for Stories or your feed.",
+      "See how bumpy any flight may be, up to 16 days ahead. Import your flights from Google Calendar, see every route on a globe, and turn a trip into a share card for Stories or your feed.",
     steps: ["Check turbulence before you fly", "Import flights from Calendar", "See your routes on the globe", "Share a Story or Feed card"],
     tech: ["Vite", "Canvas", "D3", "Google Calendar API", "Open-Meteo", "AeroDataBox"],
     image: "/assets/img/heyturbulence-800.webp",
     imageAlt: "HeyTurbulence: a globe with flight routes beside travel stats and a next-takeoff card",
   },
   {
-    title: "Duely",
-    href: "https://heyduely.com/",
-    category: "Personal finance",
-    dates: "Oct 2026 · web, iOS, Android",
-    stat: { value: "100+", label: "apps ready to pick, or forward a receipt" },
-    description:
-      "Every subscription in one place, with what you pay a month and a year, and a reminder before each renewal or free trial turns into a charge.",
-    steps: ["Forward a receipt or connect Gmail", "Claude drafts the subscription", "You confirm it", "Email before it renews"],
-    tech: ["Cloudflare Workers", "Hono", "D1", "React", "Expo", "Claude"],
-    image: "/assets/img/duely-800.webp",
-    imageAlt: "Duely dashboard: monthly subscription total with upcoming renewals and spend by category",
-  },
-  {
-    title: "Roamly",
-    href: "https://heyroamly.com/",
+    title: "Voykoo",
+    href: "https://voykoo.com/",
     category: "Travel · AI",
-    dates: "Sep 2026",
-    stat: { value: "1 min", label: "from destination to a day-by-day plan" },
+    dates: "Web and iPhone",
+    stat: { value: "2 modes", label: "city itineraries and road trips" },
     description:
       "An AI trip planner for road trips with friends: it paces the route, daily drive times and stops, then your group joins in. Or a day-by-day plan for any city.",
     steps: ["Destination, dates and pace", "Route and stops planned", "Publish the trip", "Friends ask to join"],
     tech: ["Next.js", "Cloudflare Workers", "D1", "Drizzle", "Claude", "Razorpay"],
     image: "/assets/img/roamly-800.webp",
-    imageAlt: "Roamly trip planner: Where to next, with a Dolomites photo above the trip form",
+    imageAlt: "Voykoo trip planner: Where to next, with a Dolomites photo above the trip form",
   },
   {
     title: "Tailor",
@@ -274,7 +263,7 @@ export const PROJECTS: Project[] = [
 
 export const NAV = [
   { id: "about", label: "About" },
-  { id: "work", label: "Work" },
+  { id: "work", label: "Projects" },
   { id: "experience", label: "Experience" },
   { id: "skills", label: "Skills" },
   { id: "contact", label: "Contact" },
