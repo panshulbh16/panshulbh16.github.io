@@ -94,10 +94,6 @@ export const EXPERIENCE: Experience[] = [
             lead: "Build custom application extensions and configuration",
             rest: " fitted to each client's sales and service processes.",
           },
-          {
-            lead: "Built an internal sales copilot prototype",
-            rest: " using Oracle AI Agent Studio and retrieval-augmented generation to summarize opportunities and suggest follow-up actions.",
-          },
         ],
       },
     ],
