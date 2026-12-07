@@ -15,6 +15,11 @@ test.describe('smoke @smoke', () => {
     await expect(page.locator('#skills')).toContainText('MS Ramaiah University of Applied Sciences');
     await expect(page.locator('#work h3')).toHaveText(PROJECTS);
     await expect(page.getByRole('link', { name: 'Open Voykoo' })).toHaveAttribute('href', 'https://voykoo.com/');
+    // Voykoo is live: tagged so, with both store listings one tap away.
+    const voykoo = page.locator('#work article', { hasText: 'Voykoo' }).first();
+    await expect(voykoo.getByText('Live', { exact: true })).toBeVisible();
+    await expect(voykoo.getByRole('link', { name: 'Voykoo on the App Store' })).toHaveAttribute('href', 'https://apps.apple.com/app/id6836862328');
+    await expect(voykoo.getByRole('link', { name: 'Voykoo on Google Play' })).toHaveAttribute('href', 'https://play.google.com/store/apps/details?id=com.heyroamly.app');
     await expect(page.locator('body')).not.toContainText(/Duely|HeyRoamly/i);
     await expect(page.locator('#contact')).toContainText('bharadwajpanshul@gmail.com');
 
