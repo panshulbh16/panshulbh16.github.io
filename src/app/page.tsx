@@ -19,7 +19,7 @@ import {
 } from "@/data/resume";
 import { ArrowUpRight, Cloud, Code2, Download, GraduationCap, Layers, MapPin, Wrench } from "lucide-react";
 import type { CSSProperties, ReactNode } from "react";
-import { siGithub } from "simple-icons";
+import { siApple, siGithub, siGoogleplay } from "simple-icons";
 
 function ExtLink({ href, children, className }: { href: string; children: ReactNode; className?: string }) {
   const external = href.startsWith("http");
@@ -129,8 +129,16 @@ function WorkCard({ p }: { p: Project }) {
     <article className="reveal rounded-[28px] border border-line bg-panel p-6 sm:p-10">
       <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr] lg:items-start">
         <div>
-          <p className="font-mono text-[13px] tracking-wider text-faint">
-            {p.category} · {p.dates}
+          <p className="flex flex-wrap items-center gap-x-3 gap-y-2 font-mono text-[13px] tracking-wider text-faint">
+            {p.live && (
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-accent/15 px-2.5 py-0.5 font-medium text-accent">
+                <span className="pulse-dot size-1.5 rounded-full bg-accent" aria-hidden />
+                Live
+              </span>
+            )}
+            <span>
+              {p.category} · {p.dates}
+            </span>
           </p>
           <p className="text-gradient mt-6 text-[clamp(3.2rem,9vw,4.75rem)] leading-none font-semibold tracking-[-0.05em]">
             {p.stat.value}
@@ -153,6 +161,20 @@ function WorkCard({ p }: { p: Project }) {
           ))}
         </ul>
         <div className="flex flex-wrap items-center gap-2">
+          {p.stores && (
+            <>
+              <ExtLink href={p.stores.appStore} className={pillLink}>
+                <BrandIcon icon={siApple} className="size-4" />
+                <span className="sr-only">{p.title} on the </span>
+                App Store
+              </ExtLink>
+              <ExtLink href={p.stores.googlePlay} className={pillLink}>
+                <BrandIcon icon={siGoogleplay} className="size-4" />
+                <span className="sr-only">{p.title} on </span>
+                Google Play
+              </ExtLink>
+            </>
+          )}
           {p.source && (
             <ExtLink href={p.source} className={pillLink}>
               <BrandIcon icon={siGithub} className="size-4" />

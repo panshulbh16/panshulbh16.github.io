@@ -33,7 +33,7 @@ export const PROFILE = {
   avatarUrl: "",
   role: "Technology Consultant & Product Engineer",
   description:
-    "I build Oracle Fusion Sales and Service applications at Deloitte USI. My independent projects include Voykoo, an AI travel planner, and Airbourne, a mobile flight tracker.",
+    "I build Oracle Fusion Sales and Service applications at Deloitte USI. My independent projects include Voykoo, an AI travel planner live on the web, the App Store and Google Play, and Airbourne, a mobile flight tracker.",
   location: "Bengaluru, India",
   email: "bharadwajpanshul@gmail.com",
   github: "https://github.com/panshulbh16",
@@ -50,7 +50,8 @@ export const TERMINAL: [string, string, boolean?][] = [
   ["Practice", "Oracle CX · Redwood · Sales & Service Cloud"],
   ["Building on", "Oracle Cloud since 2021"],
   ["After hours", "Next.js · Cloudflare Workers · Claude"],
-  ["Shipped", "Voykoo · Tailor"],
+  ["Live", "Voykoo on web, App Store, Google Play"],
+  ["Shipped", "Tailor"],
   ["Building", "Airbourne by Voylark · HeyTurbulence"],
   ["Location", "Bengaluru, India"],
   ["Status", "Shipping", true],
@@ -60,7 +61,7 @@ export const TERMINAL: [string, string, boolean?][] = [
 export const ABOUT = [
   "I'm a technology consultant in Deloitte's Oracle CX practice, where I design and build sales and service systems on Oracle Cloud Redwood for companies in the US and Canada.",
   "Before Deloitte I worked at SoftClouds, building Oracle Sales and Service Cloud implementations and custom Visual Builder extensions for global clients.",
-  "Outside work I build Voykoo, a travel planner that turns dates, interests and driving pace into a day-by-day itinerary. I'm also developing Airbourne, a mobile flight tracker.",
+  "Outside work I build Voykoo, a travel planner that turns dates, interests and driving pace into a day-by-day itinerary. It's live on the web, the App Store and Google Play. I'm also developing Airbourne, a mobile flight tracker.",
 ];
 
 export type Link = { label: string; href: string };
@@ -186,6 +187,9 @@ export type Project = {
   // Public URL. Omitted for work that is not public yet; `status` says why.
   href?: string;
   status?: string;
+  // Live and installable: shows a "Live" tag and the store buttons.
+  live?: true;
+  stores?: { appStore: string; googlePlay: string };
   source?: string;
   category: string;
   dates: string;
@@ -231,15 +235,20 @@ export const PROJECTS: Project[] = [
   {
     title: "Voykoo",
     href: "https://voykoo.com/",
+    live: true,
+    stores: {
+      appStore: "https://apps.apple.com/app/id6836862328",
+      googlePlay: "https://play.google.com/store/apps/details?id=com.heyroamly.app",
+    },
     category: "Travel · AI",
-    dates: "Web and iPhone",
+    dates: "Web, iPhone and Android",
     stat: { value: "2 modes", label: "city itineraries and road trips" },
     description:
       "An AI trip planner for road trips with friends: it paces the route, daily drive times and stops, then your group joins in. Or a day-by-day plan for any city.",
     steps: ["Destination, dates and pace", "Route and stops planned", "Publish the trip", "Friends ask to join"],
     tech: ["Next.js", "Cloudflare Workers", "D1", "Drizzle", "Claude", "Razorpay"],
-    image: "/assets/img/roamly-800.webp",
-    imageAlt: "Voykoo trip planner: Where to next, with a Dolomites photo above the trip form",
+    image: "/assets/img/voykoo-800.webp",
+    imageAlt: "Voykoo trip planner: Where to next?, with Bali, Dolomites and Kyoto photos beside the trip form",
   },
   {
     title: "Tailor",
