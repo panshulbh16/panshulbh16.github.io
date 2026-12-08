@@ -21,6 +21,6 @@ Pushing to `main` builds, tests and deploys to GitHub Pages (`.github/workflows/
 
 ## HeyTurbulence
 
-HeyTurbulence (by Roamly) lives at https://heyturbulence.com, published from the `heyturbulence-site` repository; its source is in the private `roamly-heyturbulence` repository.
+HeyTurbulence lives at https://heyturbulence.com, published from the `heyturbulence-site` repository; its source is in the private `roamly-heyturbulence` repository.
 
 The old copies at `/airmap/` (until 18 November 2026) and `/heyturbulence/` (until 19 November 2026) were removed on 19 November 2026; those addresses now return 404.
