@@ -33,7 +33,7 @@ export const PROFILE = {
   avatarUrl: "",
   role: "Technology Consultant & Product Engineer",
   description:
-    "I build Oracle Fusion Sales and Service applications at Deloitte USI. My independent projects include Voykoo, an AI travel planner live on the web, the App Store and Google Play, and Airbourne, a mobile flight tracker.",
+    "I build Oracle Fusion Sales and Service applications at Deloitte USI. My independent projects include Voykoo, an AI travel planner live on the web, the App Store and Google Play, and FlightNudge, a mobile flight tracker.",
   location: "Bengaluru, India",
   email: "bharadwajpanshul@gmail.com",
   github: "https://github.com/panshulbh16",
@@ -52,7 +52,7 @@ export const TERMINAL: [string, string, boolean?][] = [
   ["After hours", "Next.js · Cloudflare Workers · Claude"],
   ["Live", "Voykoo on web, App Store, Google Play"],
   ["Shipped", "Tailor"],
-  ["Building", "Airbourne by Voylark · HeyTurbulence"],
+  ["Building", "FlightNudge · HeyTurbulence"],
   ["Location", "Bengaluru, India"],
   ["Status", "Shipping", true],
 ];
@@ -61,7 +61,7 @@ export const TERMINAL: [string, string, boolean?][] = [
 export const ABOUT = [
   "I'm a technology consultant in Deloitte's Oracle CX practice, where I design and build sales and service systems on Oracle Cloud Redwood for companies in the US and Canada.",
   "Before Deloitte I worked at SoftClouds, building Oracle Sales and Service Cloud implementations and custom Visual Builder extensions for global clients.",
-  "Outside work I build Voykoo, a travel planner that turns dates, interests and driving pace into a day-by-day itinerary. It's live on the web, the App Store and Google Play. I'm also developing Airbourne, a mobile flight tracker.",
+  "Outside work I build Voykoo, a travel planner that turns dates, interests and driving pace into a day-by-day itinerary. It's live on the web, the App Store and Google Play. I'm also developing FlightNudge, a mobile flight tracker.",
 ];
 
 export type Link = { label: string; href: string };
@@ -207,17 +207,17 @@ export type Project = {
 
 export const PROJECTS: Project[] = [
   {
-    title: "Airbourne",
-    href: "https://airbourne.voylark.com/",
+    title: "FlightNudge",
+    href: "https://flightnudge.com/",
     category: "Travel · flights",
     dates: "Coming early 2027",
     stat: { value: "5 alerts", label: "delay, gate, cancellation, diversion and baggage belt, as they change" },
     description:
-      "Voylark's live flight tracker for iPhone and Android. Add a flight from a ticket PDF, a screenshot, a boarding pass or your calendar, get alerts the moment anything changes, and share it on WhatsApp with one link.",
+      "A live flight tracker for iPhone and Android. Add a flight from a ticket PDF, a screenshot, a boarding pass or your calendar, get alerts the moment anything changes, and share it on WhatsApp with one link.",
     steps: ["Import a ticket or boarding pass", "Alerts for gate, delay and cancellation", "Fog and check-in reminders", "Baggage belt the moment you land"],
     tech: ["SwiftUI", "Kotlin", "Jetpack Compose", "Supabase", "Postgres", "Deno", "FCM", "AeroDataBox"],
-    image: "/assets/img/airbourne-800.webp",
-    imageAlt: "Airbourne by Voylark: a flight card with a gate-change alert beside a landed screen showing baggage belt 7",
+    image: "/assets/img/flightnudge-blr-pnq.svg",
+    imageAlt: "FlightNudge sample flight route from Bengaluru (BLR) to Pune (PNQ)",
   },
   {
     title: "HeyTurbulence",

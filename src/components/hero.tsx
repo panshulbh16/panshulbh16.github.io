@@ -80,7 +80,7 @@ export function Hero() {
             I build sales and service systems on <b className="font-medium text-ink">Oracle Cloud</b> at{" "}
             <b className="font-medium text-ink">Deloitte USI</b>. Outside work I build{" "}
             <b className="font-medium text-ink">Voykoo</b>, an AI travel planner live on the App Store and Google Play, and{" "}
-            <b className="font-medium text-ink">Airbourne</b>, a flight tracker for iPhone and Android.
+            <b className="font-medium text-ink">FlightNudge</b>, a flight tracker for iPhone and Android.
           </p>
           <div className="rise mt-9 flex flex-wrap items-center justify-center gap-x-8 gap-y-4" style={delay(320)}>
             <a
