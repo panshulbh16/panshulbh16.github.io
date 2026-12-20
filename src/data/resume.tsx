@@ -271,11 +271,11 @@ export const PROJECTS: Project[] = [
     dates: "Dec 2026",
     stat: { value: "AES-256", label: "encryption on your device, opened with Face ID or Touch ID" },
     description:
-      "A native password manager for iPhone and Mac. Logins are encrypted on your device and sync through your own iCloud. There is no Tuckd account to create, and it works offline.",
-    steps: ["Face ID or Touch ID on every open", "Logins saved by website or app", "Weak and reused passwords flagged", "Encrypted backup and recovery file"],
+      "A native password manager for iPhone and Mac. Logins and notes are encrypted on your device and sync through your own iCloud. There is no Tuckd account to create, and it works offline.",
+    steps: ["Face ID or Touch ID on every open", "Logins saved by website or app", "Notes on small colorful cards", "Weak and reused passwords flagged", "Encrypted backup and recovery file"],
     tech: ["Swift 6", "SwiftUI", "CryptoKit", "Argon2id", "Keychain", "LocalAuthentication"],
     image: "/assets/img/tuckd-1200.webp",
-    imageAlt: "Tuckd on a Mac, showing a saved login on an emerald card, beside its iPhone lock screen with a keyhole",
+    imageAlt: "Tuckd on a Mac, showing a saved login on an emerald card, beside colorful note cards on an iPhone",
   },
 ];
 
