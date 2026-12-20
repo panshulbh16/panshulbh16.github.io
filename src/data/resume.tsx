@@ -41,7 +41,7 @@ export const PROFILE = {
 };
 
 // Badge above the name. Deliberately not an availability signal.
-export const HERO_BADGE = { status: "4 featured projects", tags: "Oracle Cloud · Full-stack · AI" };
+export const HERO_BADGE = { status: "5 featured projects", tags: "Oracle Cloud · Full-stack · AI" };
 
 // Output of `describe engineer panshul` in the hero terminal. [key, value, accent?]
 export const TERMINAL: [string, string, boolean?][] = [
@@ -52,7 +52,7 @@ export const TERMINAL: [string, string, boolean?][] = [
   ["After hours", "Next.js · Cloudflare Workers · Claude"],
   ["Live", "Voykoo on web, App Store, Google Play"],
   ["Shipped", "Tailor"],
-  ["Building", "FlightNudge · HeyTurbulence"],
+  ["Building", "FlightNudge · HeyTurbulence · Tuckd"],
   ["Location", "Bengaluru, India"],
   ["Status", "Shipping", true],
 ];
@@ -263,6 +263,19 @@ export const PROJECTS: Project[] = [
     tech: ["Next.js", "Claude", "SQLite", "Razorpay"],
     image: "/assets/img/tailor-800.webp",
     imageAlt: "Tailor: résumé and job-description boxes beside a results panel",
+  },
+  {
+    title: "Tuckd",
+    status: "In development",
+    category: "Security · Apple",
+    dates: "Dec 2026",
+    stat: { value: "AES-256", label: "encryption on your device, opened with Face ID or Touch ID" },
+    description:
+      "A native password manager for iPhone and Mac. Logins are encrypted on your device and sync through your own iCloud. There is no Tuckd account to create, and it works offline.",
+    steps: ["Face ID or Touch ID on every open", "Logins saved by website or app", "Weak and reused passwords flagged", "Encrypted backup and emergency code"],
+    tech: ["Swift 6", "SwiftUI", "CryptoKit", "Argon2id", "Keychain", "LocalAuthentication"],
+    image: "/assets/img/tuckd-1200.webp",
+    imageAlt: "Tuckd on a Mac, showing a saved login on an emerald card, beside its iPhone lock screen with a keyhole",
   },
 ];
 

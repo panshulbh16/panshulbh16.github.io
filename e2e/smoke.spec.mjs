@@ -1,7 +1,7 @@
 // Smoke tests. Tagged @smoke so the CD job can run them against the live site after a deploy.
 import { test, expect } from './fixtures.mjs';
 
-const PROJECTS = ['FlightNudge', 'HeyTurbulence', 'Voykoo', 'Tailor'];
+const PROJECTS = ['FlightNudge', 'HeyTurbulence', 'Voykoo', 'Tailor', 'Tuckd'];
 
 test.describe('smoke @smoke', () => {
   test('profile shows who I am, where I work and what I built', async ({ page }) => {
@@ -55,6 +55,14 @@ test.describe('smoke @smoke', () => {
     await expect(card.getByRole('img', { name: /FlightNudge/ })).toBeVisible();
     await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /FlightNudge/);
     await expect(page.locator('body')).not.toContainText(/Airbourne/i);
+  });
+
+  test('Tuckd is shown as in development, with nothing to open yet', async ({ page }) => {
+    await page.goto('/');
+    const card = page.locator('#work article', { hasText: 'Tuckd' }).last();
+    await expect(card.getByText('In development', { exact: true })).toBeVisible();
+    await expect(card.getByRole('link')).toHaveCount(0);
+    await expect(card.getByRole('img', { name: /Tuckd/ })).toBeVisible();
   });
 
   test('hero terminal types its intro, then takes commands', async ({ page }) => {
