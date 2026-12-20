@@ -1,7 +1,7 @@
 // Smoke tests. Tagged @smoke so the CD job can run them against the live site after a deploy.
 import { test, expect } from './fixtures.mjs';
 
-const PROJECTS = ['FlightNudge', 'HeyTurbulence', 'Voykoo', 'Tailor', 'Tuckd'];
+const PROJECTS = ['FlightNudge', 'HeyTurbulence', 'Voykoo', 'Tuckd'];
 
 test.describe('smoke @smoke', () => {
   test('profile shows who I am, where I work and what I built', async ({ page }) => {

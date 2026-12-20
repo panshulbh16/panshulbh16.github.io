@@ -33,7 +33,6 @@
   /* Each product's colour. */
   --duely: #34c38f;
   --roamly: #f59e4b;
-  --tailor: #a78bfa;
   --hunter: #4f8dff;
   --destroyer: #ff5a3c;
 
@@ -415,7 +414,7 @@ h1 {
   letter-spacing: -0.03em;
   text-decoration: none;
   overflow-wrap: anywhere;
-  background: linear-gradient(90deg, var(--duely), var(--hunter), var(--tailor), var(--roamly));
+  background: linear-gradient(90deg, var(--duely), var(--hunter), var(--roamly));
   background-size: 100% 3px;
   background-repeat: no-repeat;
   background-position: 0 100%;

@@ -41,7 +41,7 @@ export const PROFILE = {
 };
 
 // Badge above the name. Deliberately not an availability signal.
-export const HERO_BADGE = { status: "5 featured projects", tags: "Oracle Cloud · Full-stack · AI" };
+export const HERO_BADGE = { status: "4 featured projects", tags: "Oracle Cloud · Full-stack · AI" };
 
 // Output of `describe engineer panshul` in the hero terminal. [key, value, accent?]
 export const TERMINAL: [string, string, boolean?][] = [
@@ -51,7 +51,6 @@ export const TERMINAL: [string, string, boolean?][] = [
   ["Building on", "Oracle Cloud since 2021"],
   ["After hours", "Next.js · Cloudflare Workers · Claude"],
   ["Live", "Voykoo on web, App Store, Google Play"],
-  ["Shipped", "Tailor"],
   ["Building", "FlightNudge · HeyTurbulence · Tuckd"],
   ["Location", "Bengaluru, India"],
   ["Status", "Shipping", true],
@@ -249,20 +248,6 @@ export const PROJECTS: Project[] = [
     tech: ["Next.js", "Cloudflare Workers", "D1", "Drizzle", "Claude", "Razorpay"],
     image: "/assets/img/voykoo-800.webp",
     imageAlt: "Voykoo trip planner: Where to next?, with Bali, Dolomites and Kyoto photos beside the trip form",
-  },
-  {
-    title: "Tailor",
-    href: "https://tailor-production-6d17.up.railway.app/",
-    source: "https://github.com/panshulbh16/tailor",
-    category: "Careers · AI",
-    dates: "Sep 2026",
-    stat: { value: "0–100", label: "honest fit score, streamed in seconds" },
-    description:
-      "Paste a résumé and a job description. Tailor returns a fit score, the gaps, and a résumé rewritten for that role using only what's on it, streamed in as it writes.",
-    steps: ["Résumé and job description", "Fit score and verdict", "Gaps called out", "Rewrite streams in"],
-    tech: ["Next.js", "Claude", "SQLite", "Razorpay"],
-    image: "/assets/img/tailor-800.webp",
-    imageAlt: "Tailor: résumé and job-description boxes beside a results panel",
   },
   {
     title: "Tuckd",
