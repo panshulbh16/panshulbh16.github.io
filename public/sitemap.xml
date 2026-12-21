@@ -9,13 +9,4 @@
     <image:image><image:loc>https://panshulbh16.github.io/assets/img/voykoo.png</image:loc></image:image>
     <image:image><image:loc>https://panshulbh16.github.io/og.png</image:loc></image:image>
   </url>
-  <url>
-    <loc>https://panshulbh16.github.io/page-destroyer/</loc>
-    <lastmod>2026-10-14</lastmod>
-    <image:image><image:loc>https://panshulbh16.github.io/assets/img/page-destroyer.png</image:loc></image:image>
-  </url>
-  <url>
-    <loc>https://panshulbh16.github.io/page-destroyer/privacy/</loc>
-    <lastmod>2026-10-14</lastmod>
-  </url>
 </urlset>
