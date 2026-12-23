@@ -189,7 +189,6 @@ export type Project = {
   // Live and installable: shows a "Live" tag and the store buttons.
   live?: true;
   stores?: { appStore: string; googlePlay?: string };
-  turbulence?: string;
   source?: string;
   category: string;
   dates: string;
@@ -209,14 +208,13 @@ export const PROJECTS: Project[] = [
   {
     title: "FlightNudge",
     href: "https://flightnudge.com/",
-    turbulence: "https://heyturbulence.com/#turbulence",
     live: true,
     stores: { appStore: "https://apps.apple.com/app/id6845863471" },
     category: "Travel · flights",
     dates: "iPhone",
     stat: { value: "5 alerts", label: "delay, gate, cancellation, diversion and baggage belt, as they change" },
     description:
-      "Import a boarding pass on iPhone, get gate and delay alerts, and share your flight on WhatsApp. HeyTurbulence estimates how bumpy the route might be before you fly.",
+      "Import a boarding pass on iPhone, get gate and delay alerts, and share your flight on WhatsApp.",
     steps: ["Import a ticket or boarding pass", "Alerts for gate, delay and cancellation", "Fog and check-in reminders", "Baggage belt the moment you land"],
     tech: ["SwiftUI", "Kotlin", "Jetpack Compose", "Supabase", "Postgres", "Deno", "FCM", "AeroDataBox"],
     image: "/assets/img/flightnudge-blr-pnq.svg",

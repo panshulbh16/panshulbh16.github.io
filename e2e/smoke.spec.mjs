@@ -40,10 +40,9 @@ test.describe('smoke @smoke', () => {
     await expect(page.locator('h1')).toContainText('Privacy');
   });
 
-  test('HeyTurbulence links to heyturbulence.com, and its old copy here is gone', async ({ page, request }) => {
+  test('Forecast links and retired copies are absent', async ({ page, request }) => {
     await page.goto('/');
-    const card = page.locator('#work article', { hasText: 'FlightNudge' }).first();
-    await expect(card.getByRole('link', { name: /Check turbulence/ })).toHaveAttribute('href', 'https://heyturbulence.com/#turbulence');
+    await expect(page.locator('a[href*=heyturbulence]')).toHaveCount(0);
     for (const old of ['/heyturbulence/', '/airmap/']) expect((await request.get(old)).status(), old).toBe(404);
   });
 
