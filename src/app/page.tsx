@@ -177,12 +177,6 @@ function WorkCard({ p }: { p: Project }) {
               )}
             </>
           )}
-          {p.turbulence && (
-            <ExtLink href={p.turbulence} className={pillLink}>
-              Check turbulence
-              <ArrowUpRight className="size-4" aria-hidden />
-            </ExtLink>
-          )}
           {p.source && (
             <ExtLink href={p.source} className={pillLink}>
               <BrandIcon icon={siGithub} className="size-4" />
