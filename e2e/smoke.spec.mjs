@@ -51,6 +51,8 @@ test.describe('smoke @smoke', () => {
     await page.goto('/');
     const card = page.locator('#work article').first();
     await expect(card.locator('h3')).toHaveText('FlightNudge');
+    await expect(card.getByText('Live', { exact: true })).toBeVisible();
+    await expect(card.getByRole('link', { name: 'FlightNudge on the App Store' })).toHaveAttribute('href', 'https://apps.apple.com/app/id6845863471');
     await expect(card.getByRole('link', { name: /Open FlightNudge/ })).toHaveAttribute('href', 'https://flightnudge.com/');
     await expect(card.getByRole('img', { name: /FlightNudge/ })).toBeVisible();
     await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /FlightNudge/);
