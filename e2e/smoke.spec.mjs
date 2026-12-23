@@ -1,7 +1,7 @@
 // Smoke tests. Tagged @smoke so the CD job can run them against the live site after a deploy.
 import { test, expect } from './fixtures.mjs';
 
-const PROJECTS = ['FlightNudge', 'HeyTurbulence', 'Voykoo', 'Tuckd'];
+const PROJECTS = ['FlightNudge', 'Voykoo', 'Tuckd'];
 
 test.describe('smoke @smoke', () => {
   test('profile shows who I am, where I work and what I built', async ({ page }) => {
@@ -42,8 +42,8 @@ test.describe('smoke @smoke', () => {
 
   test('HeyTurbulence links to heyturbulence.com, and its old copy here is gone', async ({ page, request }) => {
     await page.goto('/');
-    const card = page.locator('#work article', { hasText: 'HeyTurbulence' }).first();
-    await expect(card.getByRole('link', { name: /Open HeyTurbulence/ })).toHaveAttribute('href', 'https://heyturbulence.com/');
+    const card = page.locator('#work article', { hasText: 'FlightNudge' }).first();
+    await expect(card.getByRole('link', { name: /Check turbulence/ })).toHaveAttribute('href', 'https://heyturbulence.com/#turbulence');
     for (const old of ['/heyturbulence/', '/airmap/']) expect((await request.get(old)).status(), old).toBe(404);
   });
 

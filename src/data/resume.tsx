@@ -51,7 +51,7 @@ export const TERMINAL: [string, string, boolean?][] = [
   ["Building on", "Oracle Cloud since 2021"],
   ["After hours", "Next.js · Cloudflare Workers · Claude"],
   ["Live", "FlightNudge · Voykoo"],
-  ["Building", "HeyTurbulence · Tuckd"],
+  ["Building", "Tuckd"],
   ["Location", "Bengaluru, India"],
   ["Status", "Shipping", true],
 ];
@@ -189,6 +189,7 @@ export type Project = {
   // Live and installable: shows a "Live" tag and the store buttons.
   live?: true;
   stores?: { appStore: string; googlePlay?: string };
+  turbulence?: string;
   source?: string;
   category: string;
   dates: string;
@@ -208,30 +209,18 @@ export const PROJECTS: Project[] = [
   {
     title: "FlightNudge",
     href: "https://flightnudge.com/",
+    turbulence: "https://heyturbulence.com/#turbulence",
     live: true,
     stores: { appStore: "https://apps.apple.com/app/id6845863471" },
     category: "Travel · flights",
     dates: "iPhone",
     stat: { value: "5 alerts", label: "delay, gate, cancellation, diversion and baggage belt, as they change" },
     description:
-      "A live flight tracker for iPhone. Add a flight from a ticket PDF, a screenshot, a boarding pass or your calendar, get alerts the moment anything changes, and share it on WhatsApp with one link.",
+      "Import a boarding pass on iPhone, get gate and delay alerts, and share your flight on WhatsApp. HeyTurbulence estimates how bumpy the route might be before you fly.",
     steps: ["Import a ticket or boarding pass", "Alerts for gate, delay and cancellation", "Fog and check-in reminders", "Baggage belt the moment you land"],
     tech: ["SwiftUI", "Kotlin", "Jetpack Compose", "Supabase", "Postgres", "Deno", "FCM", "AeroDataBox"],
     image: "/assets/img/flightnudge-blr-pnq.svg",
     imageAlt: "FlightNudge sample flight route from Bengaluru (BLR) to Pune (PNQ)",
-  },
-  {
-    title: "HeyTurbulence",
-    href: "https://heyturbulence.com/",
-    category: "Travel · flights",
-    dates: "Nov 2026 · live prototype",
-    stat: { value: "16 days", label: "of turbulence forecast, flight by flight, before you fly" },
-    description:
-      "See how bumpy any flight may be, up to 16 days ahead. Import your flights from Google Calendar, see every route on a globe, and turn a trip into a share card for Stories or your feed.",
-    steps: ["Check turbulence before you fly", "Import flights from Calendar", "See your routes on the globe", "Share a Story or Feed card"],
-    tech: ["Vite", "Canvas", "D3", "Google Calendar API", "Open-Meteo", "AeroDataBox"],
-    image: "/assets/img/heyturbulence-800.webp",
-    imageAlt: "HeyTurbulence: a globe with flight routes beside travel stats and a next-takeoff card",
   },
   {
     title: "Voykoo",

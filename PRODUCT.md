@@ -31,7 +31,7 @@ Two tracks at once: enterprise Oracle Cloud work by day (SoftClouds, then Deloit
 
 - Work: Deloitte USI, Technology Consultant, Oracle CX practice, Aug 2025 – present; SoftClouds, Software Engineer, Oct 2021 – May 2025 (owner confirmed).
 - Education: MS Ramaiah University of Applied Sciences (degree and years unknown; do not invent).
-- Featured projects: Voykoo (voykoo.com, live on web, the App Store and Google Play), FlightNudge (flightnudge.com, live on the App Store), HeyTurbulence (heyturbulence.com, live prototype) and Tuckd (native iPhone and Mac password manager, in development, not public). Screenshots live in `public/assets/img/`.
+- Featured projects: Voykoo (voykoo.com, live on web, the App Store and Google Play), FlightNudge (flightnudge.com, live on the App Store, includes HeyTurbulence at heyturbulence.com) and Tuckd (native iPhone and Mac password manager, in development, not public). Screenshots live in `public/assets/img/`.
 - No photo of the owner yet; no testimonials, client names, metrics or user counts. Never fabricate any of these.
 
 ## Product Principles
