@@ -168,11 +168,13 @@ function WorkCard({ p }: { p: Project }) {
                 <span className="sr-only">{p.title} on the </span>
                 App Store
               </ExtLink>
-              <ExtLink href={p.stores.googlePlay} className={pillLink}>
-                <BrandIcon icon={siGoogleplay} className="size-4" />
-                <span className="sr-only">{p.title} on </span>
-                Google Play
-              </ExtLink>
+              {p.stores.googlePlay && (
+                <ExtLink href={p.stores.googlePlay} className={pillLink}>
+                  <BrandIcon icon={siGoogleplay} className="size-4" />
+                  <span className="sr-only">{p.title} on </span>
+                  Google Play
+                </ExtLink>
+              )}
             </>
           )}
           {p.source && (

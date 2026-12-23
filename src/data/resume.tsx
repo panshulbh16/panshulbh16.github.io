@@ -33,7 +33,7 @@ export const PROFILE = {
   avatarUrl: "",
   role: "Technology Consultant & Product Engineer",
   description:
-    "I build Oracle Fusion Sales and Service applications at Deloitte USI. My independent projects include Voykoo, an AI travel planner live on the web, the App Store and Google Play, and FlightNudge, a mobile flight tracker.",
+    "I build Oracle Fusion Sales and Service applications at Deloitte USI. My independent projects include Voykoo, an AI travel planner live on the web, the App Store and Google Play, and FlightNudge, a flight tracker available on the App Store.",
   location: "Bengaluru, India",
   email: "bharadwajpanshul@gmail.com",
   github: "https://github.com/panshulbh16",
@@ -50,8 +50,8 @@ export const TERMINAL: [string, string, boolean?][] = [
   ["Practice", "Oracle CX · Redwood · Sales & Service Cloud"],
   ["Building on", "Oracle Cloud since 2021"],
   ["After hours", "Next.js · Cloudflare Workers · Claude"],
-  ["Live", "Voykoo on web, App Store, Google Play"],
-  ["Building", "FlightNudge · HeyTurbulence · Tuckd"],
+  ["Live", "FlightNudge · Voykoo"],
+  ["Building", "HeyTurbulence · Tuckd"],
   ["Location", "Bengaluru, India"],
   ["Status", "Shipping", true],
 ];
@@ -60,7 +60,7 @@ export const TERMINAL: [string, string, boolean?][] = [
 export const ABOUT = [
   "I'm a technology consultant in Deloitte's Oracle CX practice, where I design and build sales and service systems on Oracle Cloud Redwood for companies in the US and Canada.",
   "Before Deloitte I worked at SoftClouds, building Oracle Sales and Service Cloud implementations and custom Visual Builder extensions for global clients.",
-  "Outside work I build Voykoo, a travel planner that turns dates, interests and driving pace into a day-by-day itinerary. It's live on the web, the App Store and Google Play. I'm also developing FlightNudge, a mobile flight tracker.",
+  "Outside work I build Voykoo, a travel planner that turns dates, interests and driving pace into a day-by-day itinerary. It's live on the web, the App Store and Google Play. I also launched FlightNudge, a flight tracker available on the App Store.",
 ];
 
 export type Link = { label: string; href: string };
@@ -188,7 +188,7 @@ export type Project = {
   status?: string;
   // Live and installable: shows a "Live" tag and the store buttons.
   live?: true;
-  stores?: { appStore: string; googlePlay: string };
+  stores?: { appStore: string; googlePlay?: string };
   source?: string;
   category: string;
   dates: string;
@@ -208,11 +208,13 @@ export const PROJECTS: Project[] = [
   {
     title: "FlightNudge",
     href: "https://flightnudge.com/",
+    live: true,
+    stores: { appStore: "https://apps.apple.com/app/id6845863471" },
     category: "Travel · flights",
-    dates: "Coming early 2027",
+    dates: "iPhone",
     stat: { value: "5 alerts", label: "delay, gate, cancellation, diversion and baggage belt, as they change" },
     description:
-      "A live flight tracker for iPhone and Android. Add a flight from a ticket PDF, a screenshot, a boarding pass or your calendar, get alerts the moment anything changes, and share it on WhatsApp with one link.",
+      "A live flight tracker for iPhone. Add a flight from a ticket PDF, a screenshot, a boarding pass or your calendar, get alerts the moment anything changes, and share it on WhatsApp with one link.",
     steps: ["Import a ticket or boarding pass", "Alerts for gate, delay and cancellation", "Fog and check-in reminders", "Baggage belt the moment you land"],
     tech: ["SwiftUI", "Kotlin", "Jetpack Compose", "Supabase", "Postgres", "Deno", "FCM", "AeroDataBox"],
     image: "/assets/img/flightnudge-blr-pnq.svg",
