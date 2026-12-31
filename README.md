@@ -18,9 +18,3 @@ npm test         # unit + Playwright tests (run `npm run build` first)
 ```
 
 Pushing to `main` builds, tests and deploys to GitHub Pages (`.github/workflows/ci-cd.yml`), then smoke-tests the live site.
-
-## HeyTurbulence
-
-HeyTurbulence lives at https://heyturbulence.com, published from the `heyturbulence-site` repository; its source is in the private `roamly-heyturbulence` repository.
-
-The old copies at `/airmap/` (until 18 November 2026) and `/heyturbulence/` (until 19 November 2026) were removed on 19 November 2026; those addresses now return 404.
