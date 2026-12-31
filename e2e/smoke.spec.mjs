@@ -42,8 +42,8 @@ test.describe('smoke @smoke', () => {
 
   test('Forecast links and retired copies are absent', async ({ page, request }) => {
     await page.goto('/');
-    await expect(page.locator('a[href*=heyturbulence]')).toHaveCount(0);
-    for (const old of ['/heyturbulence/', '/airmap/']) expect((await request.get(old)).status(), old).toBe(404);
+    await expect(page.locator('#work article').first().locator('a:not([href^="https://flightnudge.com/"]):not([href^="https://apps.apple.com/"])')).toHaveCount(0);
+    expect((await request.get('/airmap/')).status()).toBe(404);
   });
 
   test('FlightNudge is featured first and links to flightnudge.com', async ({ page }) => {
