@@ -174,6 +174,16 @@ export const SKILL_GROUPS: SkillGroup[] = [
   { title: "Tools", icon: "wrench", skills: [S.git, S.gha, S.vitest, S.razorpay, S.resend] },
 ];
 
+// Add future skills here. Each entry links to its installation instructions.
+export const AGENT_SKILLS = [
+  {
+    name: "Safe to Close",
+    platforms: "Claude Code · Codex",
+    href: "https://github.com/panshulbh16/close-chat#install",
+    description: "Checks local changes and related pull requests so you know what still needs attention before closing a coding session.",
+  },
+];
+
 // The two scrolling rows above the skill cards.
 export const MARQUEE: Skill[][] = [
   [S.ts, S.react, S.next, S.cfw, S.claude, S.hono, S.d1, S.tw, S.expo, S.node],

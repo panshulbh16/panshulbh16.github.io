@@ -13,6 +13,9 @@ test.describe('smoke @smoke', () => {
     await expect(page.locator('#experience')).toContainText('Deloitte USI');
     await expect(page.locator('#experience')).toContainText('SoftClouds');
     await expect(page.locator('#skills')).toContainText('MS Ramaiah University of Applied Sciences');
+    const skills = page.locator('#skills article').filter({ hasText: 'Claude & ChatGPT skills' });
+    await expect(skills.getByRole('link', { name: 'Safe to Close' })).toHaveAttribute('href', 'https://github.com/panshulbh16/close-chat#install');
+    await expect(skills).toContainText('Claude Code · Codex');
     await expect(page.locator('#work h3')).toHaveText(PROJECTS);
     await expect(page.getByRole('link', { name: 'Open Voykoo' })).toHaveAttribute('href', 'https://voykoo.com/');
     // Voykoo is live: tagged so, with both store listings one tap away.

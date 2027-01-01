@@ -6,6 +6,7 @@ import { Checklist, ScrollWords } from "@/components/scroll-reveal";
 import { SmashButton } from "@/components/smash-button";
 import {
   ABOUT,
+  AGENT_SKILLS,
   EDUCATION,
   EXPERIENCE,
   MARQUEE,
@@ -17,7 +18,7 @@ import {
   type Skill,
   type SkillGroup,
 } from "@/data/resume";
-import { ArrowUpRight, Cloud, Code2, Download, GraduationCap, Layers, MapPin, Wrench } from "lucide-react";
+import { ArrowUpRight, Cloud, Code2, Download, GraduationCap, Layers, MapPin, TerminalSquare, Wrench } from "lucide-react";
 import type { CSSProperties, ReactNode } from "react";
 import { siApple, siGithub, siGoogleplay } from "simple-icons";
 
@@ -352,6 +353,24 @@ function Skills() {
             </ul>
           </article>
         ))}
+        <article className="reveal rounded-[24px] border border-line bg-panel p-6 sm:p-7">
+          <span className="grid size-11 place-items-center rounded-xl bg-accent/15 text-accent">
+            <TerminalSquare className="size-5" aria-hidden />
+          </span>
+          <h3 className="mt-5 text-xl font-semibold tracking-[-0.02em] text-ink">Claude &amp; ChatGPT skills</h3>
+          <ul className="mt-4 divide-y divide-line">
+            {AGENT_SKILLS.map((skill) => (
+              <li key={skill.href} className="py-4 first:pt-0 last:pb-0">
+                <ExtLink href={skill.href} className="group inline-flex items-center gap-1 font-medium text-accent hover:underline">
+                  {skill.name}
+                  <ArrowUpRight className="size-4" aria-hidden />
+                </ExtLink>
+                <span className="ml-3 inline-block font-mono text-xs text-faint">{skill.platforms}</span>
+                <p className="mt-1.5 text-sm leading-relaxed">{skill.description}</p>
+              </li>
+            ))}
+          </ul>
+        </article>
       </div>
       <article className="reveal mt-4 flex items-center gap-5 rounded-[24px] border border-line bg-panel p-6 sm:p-7">
         <span className="grid size-14 shrink-0 place-items-center rounded-2xl bg-accent/15 text-accent">
