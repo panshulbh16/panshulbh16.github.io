@@ -270,7 +270,7 @@ function ExperienceCard({ item }: { item: Experience }) {
 function ExperienceSection() {
   return (
     <Section id="experience" title="Experience">
-      <p className="reveal mt-4 text-lg">Building on Oracle Cloud since 2021.</p>
+      <p className="reveal mt-4 text-lg">Building on Oracle Cloud since 2022.</p>
       <ol className="relative mt-14 space-y-8">
         {/* Timeline rail: light into deep blue, like the headline gradient. */}
         <span

@@ -48,7 +48,7 @@ export const TERMINAL: [string, string, boolean?][] = [
   ["Name", "Panshul Bharadwaj"],
   ["Role", "Technology Consultant, Deloitte USI"],
   ["Practice", "Oracle CX · Redwood · Sales & Service Cloud"],
-  ["Building on", "Oracle Cloud since 2021"],
+  ["Building on", "Oracle Cloud since 2022"],
   ["After hours", "Next.js · Cloudflare Workers · Claude"],
   ["Live", "FlightNudge · Voykoo"],
   ["Location", "Bengaluru, India"],
