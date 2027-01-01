@@ -41,7 +41,7 @@ export const PROFILE = {
 };
 
 // Badge above the name. Deliberately not an availability signal.
-export const HERO_BADGE = { status: "4 featured projects", tags: "Oracle Cloud · Full-stack · AI" };
+export const HERO_BADGE = { status: "2 featured projects", tags: "Oracle Cloud · Full-stack · AI" };
 
 // Output of `describe engineer panshul` in the hero terminal. [key, value, accent?]
 export const TERMINAL: [string, string, boolean?][] = [
