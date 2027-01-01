@@ -29,7 +29,7 @@ Two tracks at once: enterprise Oracle Cloud work by day (SoftClouds, then Deloit
 
 ## Evidence on Hand
 
-- Work: Deloitte USI, Technology Consultant, Oracle CX practice, Aug 2025 – present; SoftClouds, Software Engineer, Oct 2021 – May 2025 (owner confirmed).
+- Work: Deloitte USI, Technology Consultant, Oracle CX practice, Aug 2025 – present; SoftClouds, Software Engineer, Jun 2022 – Jul 2025 (owner confirmed).
 - Education: MS Ramaiah University of Applied Sciences (degree and years unknown; do not invent).
 - Featured projects: Voykoo (voykoo.com, live on web, the App Store and Google Play) and FlightNudge (flightnudge.com, live on the App Store). Screenshots live in `public/assets/img/`.
 - No photo of the owner yet; no testimonials, client names, metrics or user counts. Never fabricate any of these.
